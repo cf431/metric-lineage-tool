@@ -1,0 +1,170 @@
+{
+  "ods_gz_hr_attendance": {
+    "display_name": "ods_gz_hr_attendance（考勤数据：存储员工出勤、请假、扣款等考勤明细信息）",
+    "table_name": "ods_gz_hr_attendance",
+    "comment": "考勤数据：存储员工出勤、请假、扣款等考勤明细信息",
+    "category": "pdf",
+    "confidence": "exact",
+    "note": "PDF 数据字典已收录。"
+  },
+  "人力成本汇总表": {
+    "display_name": "st_gz_labor_costreport（人力成本汇总表）",
+    "table_name": "st_gz_labor_costreport",
+    "comment": "人力成本汇总表",
+    "category": "pdf",
+    "confidence": "exact",
+    "note": "PDF 中另有 st_gz_labor_costreport_copy1，为同名拷贝表。"
+  },
+  "分期通原始业绩数据": {
+    "display_name": "ods_gz_fqt_*_original_data（分期通各区域原始数据）",
+    "table_name": "ods_gz_fqt_*_original_data",
+    "comment": "分期通各区域原始数据",
+    "category": "pdf_family",
+    "confidence": "ambiguous",
+    "note": "PDF 中为多张区域表族，如 ods_gz_fqt_hz_original_data、ods_gz_fqt_jh_original_data、ods_gz_fqt_jx_original_data、ods_gz_fqt_lyg_original_data，需按区域再落到具体表。"
+  },
+  "区域明细预估": {
+    "display_name": "dwa_gz_hnzf_data（湖南账分dwa宽表：整合员工基本信息、考勤、薪资、绩效、交易等多维度数据的宽表）",
+    "table_name": "dwa_gz_hnzf_data",
+    "comment": "湖南账分dwa宽表：整合员工基本信息、考勤、薪资、绩效、交易等多维度数据的宽表",
+    "category": "pdf",
+    "confidence": "high",
+    "note": "当前目录中该别名承载了人力、薪资、绩效、交易等宽字段，更接近该 DWA 宽表，而非仅创收统计表。"
+  },
+  "原始业绩表": {
+    "display_name": "ods_gz_hnzf_original_data_alldata（湖南账分-原始业绩数据）",
+    "table_name": "ods_gz_hnzf_original_data_alldata",
+    "comment": "湖南账分-原始业绩数据",
+    "category": "pdf",
+    "confidence": "medium",
+    "note": "当前项目字段主要落在湖南账分原始业绩表，故将泛称“原始业绩表”统一归到该表。"
+  },
+  "岗位口径映射": {
+    "display_name": "非数据库对象：岗位口径映射（本地口径映射规则）",
+    "table_name": "",
+    "comment": "本地口径映射规则",
+    "category": "non_db",
+    "confidence": "manual",
+    "note": "PDF 数据字典未收录，属于口径治理映射。"
+  },
+  "岗位口径映射表": {
+    "display_name": "非数据库对象：岗位口径映射表（本地口径映射规则）",
+    "table_name": "",
+    "comment": "本地口径映射规则",
+    "category": "non_db",
+    "confidence": "manual",
+    "note": "PDF 数据字典未收录，属于口径治理映射。"
+  },
+  "底稿": {
+    "display_name": "ods_gz_hnzf_draft_data_alldata（湖南账分-底稿数据表）",
+    "table_name": "ods_gz_hnzf_draft_data_alldata",
+    "comment": "湖南账分-底稿数据表",
+    "category": "pdf",
+    "confidence": "medium",
+    "note": "当前项目中的泛称“底稿”统一归一到湖南账分底稿全量表。"
+  },
+  "方案对比分析表": {
+    "display_name": "非数据库对象：湖南-新老方案对比分析（分析页/汇总层）",
+    "table_name": "",
+    "comment": "分析页/汇总层",
+    "category": "non_db",
+    "confidence": "manual",
+    "note": "当前并非 PDF 数据字典中的物理表，属于分析结果页；主要依赖 ods_gz_hnzf_original_data_alldata、dwa_gz_hnzf_data、st_gz_labor_costreport 等。"
+  },
+  "方案表": {
+    "display_name": "ods_gz_hnzf_competition_plans（竞争方案）",
+    "table_name": "ods_gz_hnzf_competition_plans",
+    "comment": "竞争方案",
+    "category": "pdf",
+    "confidence": "medium",
+    "note": "当前用作方案规则来源；若后续定位到新人保护标准字段，请继续与保底工资表交叉复核。"
+  },
+  "湖南账分底稿": {
+    "display_name": "ods_gz_hnzf_draft_data_alldata（湖南账分-底稿数据表）",
+    "table_name": "ods_gz_hnzf_draft_data_alldata",
+    "comment": "湖南账分-底稿数据表",
+    "category": "pdf",
+    "confidence": "exact",
+    "note": "PDF 数据字典已收录。"
+  },
+  "目标表": {
+    "display_name": "非数据库对象：目标表（业务目标维护表）",
+    "table_name": "",
+    "comment": "业务目标维护表",
+    "category": "non_db",
+    "confidence": "manual",
+    "note": "PDF 数据字典未收录，需按业务侧目标维护文件或独立目标库核对。"
+  },
+  "经理业绩表": {
+    "display_name": "ods_gz_hnzf_manager_performance（账分-经理业绩表）",
+    "table_name": "ods_gz_hnzf_manager_performance",
+    "comment": "账分-经理业绩表",
+    "category": "pdf",
+    "confidence": "exact",
+    "note": "PDF 数据字典已收录。"
+  },
+  "考勤": {
+    "display_name": "ods_gz_hr_attendance（考勤数据：存储员工出勤、请假、扣款等考勤明细信息）",
+    "table_name": "ods_gz_hr_attendance",
+    "comment": "考勤数据：存储员工出勤、请假、扣款等考勤明细信息",
+    "category": "pdf",
+    "confidence": "high",
+    "note": "“考勤”泛称统一归一到考勤明细表。"
+  },
+  "考勤表": {
+    "display_name": "ods_gz_hr_attendance（考勤数据：存储员工出勤、请假、扣款等考勤明细信息）",
+    "table_name": "ods_gz_hr_attendance",
+    "comment": "考勤数据：存储员工出勤、请假、扣款等考勤明细信息",
+    "category": "pdf",
+    "confidence": "exact",
+    "note": "PDF 数据字典已收录。"
+  },
+  "花名册": {
+    "display_name": "非数据库对象：花名册（钉钉/人事主数据）",
+    "table_name": "",
+    "comment": "钉钉/人事主数据",
+    "category": "non_db",
+    "confidence": "manual",
+    "note": "PDF 数据字典未收录，属于外部主数据来源。"
+  },
+  "薪资底稿表": {
+    "display_name": "ods_gz_hnzf_draft_data_alldata（湖南账分-底稿数据表）",
+    "table_name": "ods_gz_hnzf_draft_data_alldata",
+    "comment": "湖南账分-底稿数据表",
+    "category": "pdf",
+    "confidence": "high",
+    "note": "当前目录里的薪资/绩效字段与湖南账分底稿字段高度一致。"
+  },
+  "薪酬规则表": {
+    "display_name": "ods_gz_hnzf_competition_plans（竞争方案）",
+    "table_name": "ods_gz_hnzf_competition_plans",
+    "comment": "竞争方案",
+    "category": "pdf",
+    "confidence": "medium",
+    "note": "现阶段按方案规则表归一；涉及保护绩效标准时，建议补充与 ods_gz_hnzf_guaranteed_minimum_wage 交叉核对。"
+  },
+  "账分原始业绩数据": {
+    "display_name": "ods_gz_hnzf_original_data_alldata（湖南账分-原始业绩数据）",
+    "table_name": "ods_gz_hnzf_original_data_alldata",
+    "comment": "湖南账分-原始业绩数据",
+    "category": "pdf",
+    "confidence": "exact",
+    "note": "PDF 数据字典已收录。"
+  },
+  "账分原始数据": {
+    "display_name": "ods_gz_hnzf_original_data_alldata（湖南账分-原始业绩数据）",
+    "table_name": "ods_gz_hnzf_original_data_alldata",
+    "comment": "湖南账分-原始业绩数据",
+    "category": "pdf",
+    "confidence": "high",
+    "note": "“账分原始数据”泛称统一归一到湖南账分原始业绩全量表。"
+  },
+  "配置表": {
+    "display_name": "非数据库对象：配置表（本地口径参数）",
+    "table_name": "",
+    "comment": "本地口径参数",
+    "category": "non_db",
+    "confidence": "manual",
+    "note": "PDF 数据字典未收录，属于本地参数配置。"
+  }
+}
